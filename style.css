@@ -1,0 +1,15 @@
+
+@font-face{font-family:Baloo;src:url(baloo2.ttf);font-weight:400 800;font-display:swap}
+@font-face{font-family:Figtree;src:url(figtree.ttf);font-weight:300 900;font-display:swap}
+:root{--bg:#fff;--ink:#0c2233;--muted:#4d6475;--soft:#e2f1fd;--link:#005cb0;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1a26;--ink:#eaf4fb;--muted:#a3bccd;--soft:#14303f;--link:#7cc0ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif}
+header{background:#0067c5;color:#fff}header div,main,footer{max-width:44rem;margin:auto;padding:1rem 1.25rem}
+header div{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.25rem}
+.brand{display:flex;align-items:center;gap:.5rem;font:800 1.5rem Baloo,sans-serif;margin-right:auto}
+.brand img{width:2.5rem;height:2.5rem;object-fit:contain}
+header a{color:#fff;text-decoration:none;padding:.6rem 0}header nav{display:flex;gap:1.25rem}header nav a{text-decoration:underline}
+h1{font:800 clamp(2rem,7vw,3rem)/1.1 Baloo,sans-serif;margin:1.5rem 0 .75rem;text-wrap:balance}
+h2{font:700 1.4rem/1.25 Baloo,sans-serif;margin:2rem 0 .4rem}p{margin:.5rem 0}a{color:var(--link)}
+.lead{font-size:1.2rem;color:var(--muted)}.box{background:var(--soft);border-radius:1rem;padding:1rem 1.25rem;margin:1.5rem 0}
+li{margin:.4rem 0}footer{color:var(--muted);font-size:.9rem;padding-bottom:3rem;margin-top:2rem}
