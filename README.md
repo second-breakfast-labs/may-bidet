@@ -1,5 +1,3 @@
-# May Bidet
+# May Bidet is now Bidetective
 
-Home, support and privacy pages for the May Bidet app, by Second Breakfast Labs.
-
-https://second-breakfast-labs.github.io/may-bidet/
+These pages forward to https://second-breakfast-labs.github.io/bidetective/
